@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0451-sort-characters-by-frequency](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/0451-sort-characters-by-frequency) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/0884-uncommon-words-from-two-sentences) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1358-number-of-substrings-containing-all-three-characters) |
+| [1844-replace-all-digits-with-characters](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1844-replace-all-digits-with-characters) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/3348-smallest-divisible-digit-product-ii) |
