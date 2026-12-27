@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1441-build-an-array-with-stack-operations](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1441-build-an-array-with-stack-operations) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1480-running-sum-of-1d-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1480-running-sum-of-1d-array) |
+| [1929-concatenation-of-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2295-replace-elements-in-an-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0682-baseball-game](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/0682-baseball-game) |
 | [1441-build-an-array-with-stack-operations](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1441-build-an-array-with-stack-operations) |
+| [1929-concatenation-of-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/1929-concatenation-of-array) |
 | [2295-replace-elements-in-an-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/2295-replace-elements-in-an-array) |
 | [2553-separate-the-digits-in-an-array](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/2553-separate-the-digits-in-an-array) |
 | [3498-reverse-degree-of-a-string](https://github.com/lamaniaditya275-spec/leetcode-dsa/tree/master/3498-reverse-degree-of-a-string) |
