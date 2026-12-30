@@ -1,16 +1,16 @@
 class Solution {
 public:
-    vector<int> smallerNumbersThanCurrent(vector<int>& n) {
+    vector<int> smallerNumbersThanCurrent(vector<int>& nums) {
         vector<int> ans;
 
-        for(int i = 0; i< n.size() ;i++){
-            int cou = 0;
-            for(int j = 0 ;j< n.size() ; j++){
-               if(n[i] > n[j]){
-                cou ++;
-               }
+        for(int i = 0; i<nums.size(); i++){
+            int cur  = 0;
+            for(int j = 0 ; j<nums.size(); j++){
+                if(i != j){
+                    if(nums[i] > nums[j])cur++;
+                }
             }
-            ans.push_back(cou);
+            ans.push_back(cur);
         }
         return ans;
     }
